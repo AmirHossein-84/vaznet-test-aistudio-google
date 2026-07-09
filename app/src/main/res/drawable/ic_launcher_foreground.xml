@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shadow/Scale Body Background -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M30,24h48c5.5,0 10,4.5 10,10v48c0,5.5 -4.5,10 -10,10h-48c-5.5,0 -10,-4.5 -10,-10v-48c0,-5.5 4.5,-10 10,-10z" />
+    
+    <!-- Scale Glass Panel / Inner Border -->
+    <path
+        android:strokeColor="#81C784"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M34,28h40c3.3,0 6,2.7 6,6v40c0,3.3 -2.7,6 -6,6h-40c-3.3,0 -6,-2.7 -6,-6v-40c0,-3.3 2.7,-6 6,-6z" />
+
+    <!-- Scale Display (Top Screen) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M44,32h20c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4h-20c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+
+    <!-- Scale Needle/Dial inside Screen -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M54,34l3,8h-6z" />
+
+    <!-- Left Footprint Silhouette -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M40,50c-3,0 -5,2.5 -5,5.5v15c0,3 2,5.5 5,5.5s5,-2.5 5,-5.5v-15c0,-3 -2,-5.5 -5,-5.5z" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M40,46c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2s-0.9,-2 -2,-2z" />
+
+    <!-- Right Footprint Silhouette -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M68,50c-3,0 -5,2.5 -5,5.5v15c0,3 2,5.5 5,5.5s5,-2.5 5,-5.5v-15c0,-3 -2,-5.5 -5,-5.5z" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M68,46c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2s-0.9,-2 -2,-2z" />
+</vector>

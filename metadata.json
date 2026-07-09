@@ -1,0 +1,6 @@
+{
+  "name": "وزنت",
+  "description": "برنامه تخصصی کالری‌شمار و تناسب اندام وزنت، شبیه به کرفس",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
